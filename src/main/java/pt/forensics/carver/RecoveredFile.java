@@ -15,4 +15,5 @@ public record RecoveredFile(String extension, long startOffset, long endOffset) 
         byte[] bytes = disk.readBytes(this.startOffset, (int) size());
         Files.write(outputFile, bytes);
     }
+
 }

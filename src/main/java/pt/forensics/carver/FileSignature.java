@@ -1,6 +1,5 @@
 package pt.forensics.carver;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public record FileSignature(String extension, byte[] header, byte[] footer) {
@@ -9,4 +8,5 @@ public record FileSignature(String extension, byte[] header, byte[] footer) {
         byte[] footer = new byte[]  {(byte) 0xFF, (byte) 0xD9};
         return List.of(new FileSignature("jpg", header, footer));
     }
+
 }
